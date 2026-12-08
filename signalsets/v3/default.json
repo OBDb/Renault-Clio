@@ -231,6 +231,10 @@
     {"id": "CLIO_LEVEL_ASSISTANCE",     "path": "Engine",   "fmt": {"bix": 120, "len": 8,  "max": 255,                                            "unit": "percent"           }, "name": "Level of assistance available"},
     {"id": "CLIO_VSS_RECALCULATED_PAS", "path": "Movement", "fmt": {"bix": 144, "len": 16, "max": 32767, "min": -32768,             "sign": true, "unit": "kilometersPerHour" }, "name": "Vehicle speed recalculated by pas"}
   ]},
+{ "hdr": "742", "din": "C0", "dbg": true, "cmd": {"22": "0101"}, "freq": 0.25,
+  "signals": [
+    {"id": "CLIO_STEER_WHL_SPD_CALC", "path": "Control", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "add": -3276.7, "unit": "unknown" }, "name": "Steering wheel speed"}
+  ]},
 { "hdr": "742", "rax": "762", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "03"}, "freq": 1,
   "signals": [
     {"id": "CLIO_PULLING_CORR_PROGRAM", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Pulling correction program"}
@@ -326,6 +330,10 @@
 { "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "020E"}, "freq": 3600,
   "signals": [
     {"id": "CLIO_MAINTENANCE_AUTONOMY_CURRENT_DAYS", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "unknown" }, "name": "Maintenance autonomy/current value days"}
+  ]},
+{ "hdr": "743", "rax": "763", "din": "C0", "dbg": true, "cmd": {"22": "2006"}, "freq": 5,
+  "signals": [
+    {"id": "CLIO_BAT_V", "path": "Battery", "fmt": { "len": 16, "max": 6553, "div": 10, "unit": "volts" }, "name": "Battery voltage"}
   ]},
 { "hdr": "743", "rax": "763", "dbg": true, "cmd": {"22": "2008"}, "freq": 1,
   "signals": [
