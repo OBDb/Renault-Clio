@@ -39,7 +39,7 @@
   ]},
 { "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "4B06"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016], "from": 2018 },
   "signals": [
-    {"id": "CLIO_ODO", "path": "Trips", "fmt": { "len": 32, "max": 42949672.950000003, "div": 100, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "CLIO_ODO", "path": "Trips", "fmt": { "len": 32, "max": 42949672.95, "div": 100, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "740", "rax": "760", "fcm1": true, "cmd": {"22": "4B07"}, "freq": 1, "dbgfilter": { "to": 2012, "years": [2014, 2015, 2016], "from": 2018 },
   "signals": [
